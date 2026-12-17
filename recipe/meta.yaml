@@ -4,7 +4,7 @@
 
 package:
   name: r-pushoverr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 626e15e829edc1457570aab590d3a1038b59f906eb1d270e4a158009a539aa16
 
 build:
-  number: 3
+  number: 4
   rpaths:
     - lib/R/lib/
     - lib/
